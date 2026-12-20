@@ -10,7 +10,7 @@ import enquiryRoutes from './routes/enquiryRoutes.js'
 import authRoutes from './routes/authRoutes.js'
 import adminPropertyRoutes from './routes/adminPropertyRoutes.js'
 import adminEnquiryRoutes from './routes/adminEnquiryRoutes.js'
-
+import adminDashboardRoutes from './routes/adminDashboardRoutes.js'
 const app = express()
 
 // ==========================================
@@ -99,6 +99,7 @@ app.use('/api/v1/enquiries', enquiryRoutes)
 app.use('/api/v1/auth', authRoutes)
 app.use('/api/v1/admin/properties', adminPropertyRoutes)
 app.use('/api/v1/admin/enquiries', adminEnquiryRoutes)
+app.use('/api/v1/admin/dashboard', adminDashboardRoutes)
 // ==========================================
 // 404 HANDLER
 // ==========================================
