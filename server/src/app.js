@@ -8,6 +8,8 @@ import { rateLimit } from 'express-rate-limit'
 import propertyRoutes from './routes/propertyRouters.js'
 import enquiryRoutes from './routes/enquiryRoutes.js'
 import authRoutes from './routes/authRoutes.js'
+import adminPropertyRoutes from './routes/adminPropertyRoutes.js'
+import adminEnquiryRoutes from './routes/adminEnquiryRoutes.js'
 
 const app = express()
 
@@ -95,6 +97,8 @@ app.get('/api/v1/health', (req, res) => {
 app.use('/api/v1/properties', propertyRoutes)
 app.use('/api/v1/enquiries', enquiryRoutes)
 app.use('/api/v1/auth', authRoutes)
+app.use('/api/v1/admin/properties', adminPropertyRoutes)
+app.use('/api/v1/admin/enquiries', adminEnquiryRoutes)
 // ==========================================
 // 404 HANDLER
 // ==========================================

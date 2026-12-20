@@ -12,7 +12,7 @@ import {
   X,
 } from "lucide-react";
 
-import { useQuery } from "@tanstack/react-query";
+import { useQuery } from "@tanstack/react-query"
 import { getFeaturedProperties } from "./services/propertyService";
 import { BrowserRouter, Routes, Route, useLocation } from "react-router-dom";
 import PropertiesPage from "./pages/properties/PropertiesPage";
@@ -21,7 +21,10 @@ import AdminLoginPage from "./pages/admin/AdminLoginPage";
 import AdminProtectedRoute from "./components/admin/AdminProtectedRoute";
 import AdminLayout from "./components/admin/AdminLayout";
 import AdminDashboardPage from "./pages/admin/AdminDashboardPage";
-
+import AdminPropertiesPage from "./pages/admin/AdminPropertiesPage";
+import AdminEnquiriesPage from "./pages/admin/AdminEnquiriesPage";
+// import AdminPropertiesPage from './pages/admin/AdminPropertiesPage'
+import AdminPropertyFormPage from "./pages/admin/AdminPropertyFormPage";
 import "./App.css";
 
 import { useState } from "react";
@@ -548,7 +551,12 @@ function AppContent() {
         <Route path="/admin/login" element={<AdminLoginPage />} />
         <Route element={<AdminProtectedRoute />}>
           <Route path="/admin" element={<AdminLayout />}>
+            {/* <Route index element={<AdminDashboardPage />} /> */}
             <Route index element={<AdminDashboardPage />} />
+            <Route path="properties" element={<AdminPropertiesPage />} />
+            <Route path="properties/new" element={<AdminPropertyFormPage />} />
+            <Route path="enquiries" element={<AdminEnquiriesPage />} />
+            <Route path="properties/:id/edit" element={<AdminPropertyFormPage />} />
           </Route>
         </Route>
         <Route
