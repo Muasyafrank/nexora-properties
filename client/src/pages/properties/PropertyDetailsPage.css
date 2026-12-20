@@ -1,0 +1,470 @@
+.property-details-page {
+  background: #F7F4EE;
+  min-height: 100vh;
+}
+
+.details-topbar {
+  padding: 25px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.details-topbar a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 12px;
+}
+
+.details-topbar > span {
+  color: #806443;
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.details-image {
+  height: 520px;
+  margin: 0 7%;
+  position: relative;
+  overflow: hidden;
+}
+
+.details-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.details-image > span {
+  position: absolute;
+  left: 25px;
+  bottom: 25px;
+  background: #C6A66B;
+  padding: 12px 18px;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.details-layout {
+  padding: 75px 7% 100px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 350px;
+  gap: 70px;
+  align-items: start;
+}
+
+.details-type,
+.sidebar-label {
+  font-size: 10px;
+  color: #806443;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.details-main h1 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(38px, 5vw, 58px);
+  font-weight: 400;
+  margin: 15px 0;
+}
+
+.details-location {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #777;
+  font-size: 13px;
+}
+
+.details-location svg {
+  color: #806443;
+}
+
+.details-specifications {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 35px;
+  border-top: 1px solid #ddd6ca;
+  border-bottom: 1px solid #ddd6ca;
+  padding: 25px 0;
+  margin-top: 35px;
+}
+
+.specification {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.specification > svg {
+  color: #806443;
+}
+
+.specification div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.specification strong {
+  font-size: 14px;
+}
+
+.specification span {
+  font-size: 10px;
+  color: #777;
+}
+
+.details-description {
+  margin-top: 45px;
+}
+
+.details-description h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 29px;
+  font-weight: 400;
+}
+
+.details-description > p {
+  color: #666;
+  font-size: 13px;
+  line-height: 2;
+}
+
+.property-highlights {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.property-highlights p {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  font-size: 12px;
+  color: #555;
+}
+
+.property-highlights svg {
+  color: #806443;
+  flex-shrink: 0;
+}
+
+.details-sidebar {
+  background: white;
+  padding: 30px;
+  position: sticky;
+  top: 30px;
+}
+
+.details-sidebar h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 28px;
+  font-weight: 400;
+  margin: 15px 0;
+}
+
+.listing-purpose {
+  color: #777;
+  font-size: 11px;
+}
+
+.enquiry-button,
+.visit-button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 16px;
+  margin-top: 25px;
+  font-size: 11px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.enquiry-button {
+  background: #171717;
+  color: white;
+}
+
+.visit-button {
+  border: 1px solid #171717;
+  color: #171717;
+  margin-top: 12px;
+}
+
+.sidebar-note {
+  border-top: 1px solid #eee;
+  margin-top: 25px;
+  padding-top: 20px;
+}
+
+.sidebar-note p {
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.sidebar-note span {
+  color: #777;
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+.property-not-found {
+  padding: 100px 7%;
+  text-align: center;
+}
+
+.property-not-found h1 {
+  font-family: "Playfair Display", serif;
+  font-size: 42px;
+  font-weight: 400;
+}
+
+.property-not-found p {
+  color: #777;
+}
+
+.property-not-found a {
+  display: inline-block;
+  background: #171717;
+  color: white;
+  padding: 15px 25px;
+  margin-top: 15px;
+}
+
+@media (max-width: 850px) {
+  .details-layout {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .details-sidebar {
+    position: static;
+  }
+
+  .details-image {
+    height: 400px;
+  }
+}
+
+@media (max-width: 600px) {
+  .details-topbar {
+    padding: 20px 5%;
+  }
+
+  .details-topbar > span {
+    display: none;
+  }
+
+  .details-image {
+    margin: 0 5%;
+    height: 280px;
+  }
+
+  .details-layout {
+    padding: 50px 5%;
+  }
+
+  .details-specifications {
+    gap: 20px;
+  }
+
+  .property-highlights {
+    grid-template-columns: 1fr;
+  }
+}
+/* PROPERTY ENQUIRY SECTION */
+
+.property-enquiry-section {
+  padding: 100px 7%;
+  background: #F7F4EE;
+}
+
+.enquiry-heading {
+  max-width: 650px;
+  margin: 0 auto 45px;
+  text-align: center;
+}
+
+.enquiry-heading > span {
+  color: #806443;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.enquiry-heading h2 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(30px, 4vw, 43px);
+  margin: 15px 0;
+  color: #171717;
+}
+
+.enquiry-heading p {
+  color: #777;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.enquiry-card {
+  max-width: 850px;
+  margin: auto;
+  padding: 45px;
+  background: white;
+  box-shadow: 0 15px 50px rgba(0, 0, 0, 0.06);
+}
+
+.enquiry-property-info {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-bottom: 25px;
+  margin-bottom: 30px;
+  border-bottom: 1px solid #eee;
+}
+
+.enquiry-property-info span {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #806443;
+}
+
+.enquiry-property-info strong {
+  font-family: "Playfair Display", serif;
+  font-size: 22px;
+  color: #171717;
+}
+
+.enquiry-property-info small {
+  color: #777;
+  font-size: 13px;
+}
+
+.enquiry-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+}
+
+.enquiry-form-grid label {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  color: #333;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.enquiry-form-grid input,
+.enquiry-form-grid select,
+.enquiry-form-grid textarea {
+  width: 100%;
+  padding: 15px;
+  border: 1px solid #e5e5e5;
+  background: #fafafa;
+  outline: none;
+  color: #171717;
+  font-size: 13px;
+  transition: border-color 0.3s;
+}
+
+.enquiry-form-grid input:focus,
+.enquiry-form-grid select:focus,
+.enquiry-form-grid textarea:focus {
+  border-color: #C6A66B;
+}
+
+.enquiry-form-grid textarea {
+  resize: vertical;
+}
+
+.enquiry-message {
+  grid-column: 1 / -1;
+}
+
+.enquiry-submit {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  width: 100%;
+  padding: 17px;
+  margin-top: 30px;
+  background: #171717;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 700;
+  transition: background 0.3s;
+}
+
+.enquiry-submit:hover {
+  background: #806443;
+}
+
+.enquiry-privacy {
+  margin-top: 18px;
+  text-align: center;
+  color: #888;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.enquiry-success {
+  padding: 35px 10px;
+  text-align: center;
+}
+
+.enquiry-success > svg {
+  color: #806443;
+  display: block;
+  margin: 0 auto 25px;
+}
+
+.enquiry-success h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 28px;
+  margin-bottom: 12px;
+}
+
+.enquiry-success p {
+  max-width: 500px;
+  margin: 0 auto 25px;
+  color: #777;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.enquiry-success button {
+  padding: 14px 24px;
+  background: #C6A66B;
+  border: none;
+  color: #171717;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 650px) {
+  .property-enquiry-section {
+    padding: 65px 5%;
+  }
+
+  .enquiry-card {
+    padding: 25px 20px;
+  }
+
+  .enquiry-form-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .enquiry-message {
+    grid-column: auto;
+  }
+}
